@@ -1,6 +1,6 @@
 import { io } from "socket.io-client";
 
 const socket = io(
-  "https://YOUR_RENDER_URL.onrender.com"
+  "https://p2p-web-share-wulf.onrender.com"
 );
 export default socket;
